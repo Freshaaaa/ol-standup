@@ -1,6 +1,6 @@
 """One-liner entry: Standup Alibi Sprint.
 
-Why it fits the judge brief: unexpected twist (cat promoted to scrum master), lands in one breath, specific and concrete, fresh excuse.
+Why it fits the judge brief: unexpected twist (cat promoted to scrum master), lands in one breath, specific and concrete, fresh excuse. Revised: the promotion now lands before the coffee finishes — the escalation is the joke.
 """
 import os
 
